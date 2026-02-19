@@ -1,0 +1,50 @@
+http://localhost:8080/api/users/register
+
+{
+  "username": "Mike123",
+  "name": "Mike",
+  "mobileNumber": "9876545210",
+  "email": "mike@example.com",
+  "confirmEmail": "mike@example.com",
+  "address": "45 Main Street",
+  "password": "password12",
+  "confirmPassword": "password12",
+  "hintQuestion": "What is your pet name?",
+  "hintAnswer": "Bob"
+}
+
+http://localhost:8080/api/bills
+
+{
+  "uniqueServiceNumber": "USN123423",
+  "consumerNumber": "CN98766",
+  "serviceNumber": "SN12345",
+  "eroName": "Central ",
+  "address": "AB Street, City",
+  "currentMonthBill": 890.00,
+  "billDate": "2024-02-05",
+  "arrears": 210.00,
+  "arrearsAsOnDate": "2024-01-31",
+  "totalAmount": 1050.00,
+  "dueDate": "2024-02-15",
+  "lastMonthPaidDate": "2024-01-10",
+  "amountPaidForCurrentMonth": 888,
+  "status": "UNPAID",
+  "userId": 1
+}
+
+http://localhost:8080/api/bills/USN123467
+
+http://localhost:8080/api/payment/process
+
+{
+  "billId": 1,
+  "paymentMethod": "CREDIT_CARD",
+  "amount": 1050.00,
+  "nameOnCard": "John Doe",
+  "cardNumber": "4532015112830366",
+  "expirationDate": "12/2025",
+  "cvv": "123"
+}
+
+http://localhost:8080/api/payment/bill/TXN-7B0634FC-1
